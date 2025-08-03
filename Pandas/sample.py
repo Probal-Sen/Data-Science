@@ -1,0 +1,10 @@
+import pandas as pd
+df=pd.read_csv("sample.csv")
+print("data set \n",df)
+print("Total Missed data in Columns")
+print(df.isnull().sum())
+print("After filling Missing data by Mean")
+df.fillna(df.mean(numeric_only=True),inplace=True)
+print(df)
+print("Total Missed data in Columns")
+print(df.isnull().sum())
